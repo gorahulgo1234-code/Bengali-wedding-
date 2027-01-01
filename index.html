@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>শুভ বিবাহ | শ্রীময়ী ও অভিজিৎ — ১৯ ফেব্রুয়ারি ২০২৭</title>
+<meta name="description" content="শ্রীময়ী দে ও অভিজিৎ দত্তের শুভ বিবাহের আমন্ত্রণ। Wedding invitation of Sreemoye & Abhijeet, 19 February 2027.">
+<meta name="theme-color" content="#5c0b14">
+<meta property="og:title" content="শুভ বিবাহ | শ্রীময়ী ও অভিজিৎ">
+<meta property="og:description" content="আপনাদের সাদর আমন্ত্রণ — ১৯ ফেব্রুয়ারি ২০২৭">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/alpona.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Hind+Siliguri:wght@400;500;600&family=Tiro+Bangla&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<noscript><style>#cover,#music{display:none}body{overflow:auto!important}</style></noscript>
+</head>
+<body class="locked">
+
+<div id="cover" role="dialog" aria-label="আমন্ত্রণ">
+  <img class="spin cover-alpona" src="assets/alpona.svg" alt="">
+  <p class="cover-top">শ্রীশ্রী প্রজাপতয়ে নমঃ</p>
+  <div class="envelope" aria-hidden="true">
+    <div class="env-back"></div>
+    <div class="env-letter"><span data-c="brideShort"></span><i>ও</i><span data-c="groomShort"></span></div>
+    <div class="env-front"></div>
+    <div class="env-flap"></div>
+    <div class="env-seal">শুভ বিবাহ</div>
+  </div>
+  <button class="btn gold" id="accept" type="button">আমন্ত্রণ গ্রহণ করুন</button>
+  <p class="en">You are cordially invited</p>
+</div>
+
+<canvas id="sky" aria-hidden="true"></canvas>
+<div id="progress" aria-hidden="true"></div>
+<button id="music" type="button" aria-pressed="false" aria-label="সঙ্গীত চালু করুন" hidden>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/><path class="slash" d="M3 3l18 18"/></svg>
+</button>
+
+<div id="site" inert>
+<nav aria-label="প্রধান">
+  <a href="#home">প্রচ্ছদ</a><a href="#story">গল্প</a><a href="#couple">বর-কনে</a><a href="#events">অনুষ্ঠান</a><a href="#gallery">ছবি</a><a href="#venue">ঠিকানা</a><a href="#rsvp">উত্তর দিন</a>
+</nav>
+
+<main>
+<header id="home" class="hero">
+  <img class="spin hero-alpona" src="assets/alpona.svg" alt="" data-parallax="80">
+  <img class="corner tl" src="assets/floral.svg" alt=""><img class="corner tr" src="assets/floral.svg" alt="">
+  <div class="hero-inner">
+    <p class="kicker intro">শুভ বিবাহ</p>
+    <h1><span class="intro" data-c="brideShort"></span><em class="intro">&amp;</em><span class="intro" data-c="groomShort"></span></h1>
+    <p class="en intro">Sreemoye &amp; Abhijeet</p>
+    <div class="divider intro"></div>
+    <p class="quote intro">দুটি প্রাণ, একটি পথ —<br>আজ থেকে জীবনের প্রতিটি ঋতু একসাথে।</p>
+    <p class="date intro" data-c="dateText"></p>
+    <div class="count intro" id="count">
+      <div><b id="cd">০</b><span>দিন</span></div><div><b id="ch">০</b><span>ঘণ্টা</span></div><div><b id="cm">০</b><span>মিনিট</span></div><div><b id="cs">০</b><span>সেকেন্ড</span></div>
+    </div>
+    <p id="arrived" hidden>আজ সেই শুভ দিন!</p>
+  </div>
+</header>
+
+<section id="story" class="paper">
+  <div class="head reveal"><p class="en">Our Story</p><h2>আমাদের গল্প</h2><div class="divider"></div></div>
+  <p class="lead reveal">[বর ও কনের সংক্ষিপ্ত পরিচয় এখানে লিখুন — দুই পরিবারের দুটি মানুষ, যাঁদের পথ একদিন এক হয়ে গেল।]</p>
+  <ol class="timeline" id="timeline"><span class="line" aria-hidden="true"></span></ol>
+</section>
+
+<section id="couple" class="cream">
+  <div class="head reveal"><p class="en">The Bride &amp; The Groom</p><h2>কনে ও বর</h2><div class="divider"></div></div>
+  <div class="people" id="people"></div>
+</section>
+
+<section id="events" class="maroon">
+  <img class="spin bg-alpona" src="assets/alpona.svg" alt="" data-parallax="140">
+  <div class="head reveal"><p class="en">Wedding Ceremonies</p><h2>মাঙ্গলিক অনুষ্ঠান</h2><div class="divider"></div></div>
+  <div class="events" id="eventList"></div>
+</section>
+
+<section id="gallery" class="night">
+  <div class="head reveal"><p class="en">Gallery</p><h2>স্মৃতির অ্যালবাম</h2><div class="divider"></div></div>
+  <div class="masonry" id="photos"></div>
+</section>
+
+<section id="family" class="cream">
+  <article class="card-paper reveal">
+    <img class="corner tl" src="assets/floral.svg" alt=""><img class="corner br" src="assets/floral.svg" alt="">
+    <p class="kicker">শ্রীশ্রী প্রজাপতয়ে নমঃ</p>
+    <h2>সবিনয় নিবেদন</h2>
+    <p data-c="invitation"></p>
+    <div class="divider"></div>
+    <h3>আশীর্বাদক</h3>
+    <p data-c="grandparents"></p>
+    <div class="two">
+      <div><h3>কন্যাপক্ষ</h3><p>শ্রী সাগর দে<br>শ্রীমতী মধুমিতা দে</p></div>
+      <div><h3>পাত্রপক্ষ</h3><p>শ্রী কৃষ্ণকান্ত দত্ত<br>শ্রীমতী সম্প্রীতি দত্ত</p></div>
+    </div>
+    <h3>পরিবারবর্গ</h3>
+    <p data-c="family"></p>
+  </article>
+</section>
+
+<section id="venue" class="green">
+  <div class="head reveal"><p class="en">The Venue</p><h2>বিবাহ বাসর</h2><div class="divider"></div></div>
+  <div class="venue reveal">
+    <div class="map"><span>মানচিত্র লোড হচ্ছে…</span><iframe id="map" title="অনুষ্ঠানস্থলের মানচিত্র" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    <div>
+      <h3 data-c="venue"></h3><p data-c="address"></p>
+      <p class="date" data-c="dateText"></p><p>লগ্ন: <span data-c="time"></span></p>
+      <a class="btn gold" id="directions" target="_blank" rel="noopener">পথনির্দেশ দেখুন</a>
+    </div>
+  </div>
+</section>
+
+<section id="rsvp" class="red">
+  <div class="head reveal"><p class="en">RSVP</p><h2>আপনার উপস্থিতি জানান</h2><div class="divider"></div></div>
+  <form id="form" class="reveal" novalidate>
+    <label>আপনার নাম<input name="name" autocomplete="name" maxlength="80" required></label>
+    <fieldset><legend>আপনি কি আসছেন?</legend>
+      <label class="pill"><input type="radio" name="attending" value="হ্যাঁ" checked><span>হ্যাঁ, আসছি</span></label>
+      <label class="pill"><input type="radio" name="attending" value="না"><span>দুঃখিত, পারছি না</span></label>
+    </fieldset>
+    <label id="guestField">অতিথির সংখ্যা<input name="guests" type="number" min="1" max="20" value="1" inputmode="numeric"></label>
+    <label>বর-কনের জন্য বার্তা (ঐচ্ছিক)<textarea name="message" rows="3" maxlength="400"></textarea></label>
+    <p id="formError" role="alert"></p>
+    <button class="btn gold" type="submit">পাঠান</button>
+    <p class="small">যোগাযোগ: <span data-c="contact"></span></p>
+  </form>
+  <div id="success" role="status" hidden>
+    <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="45"/><path d="M28 52l15 15 30-33"/></svg>
+    <h3 id="successTitle"></h3><p id="successText"></p>
+    <a class="btn gold" id="wa" target="_blank" rel="noopener" hidden>WhatsApp-এ পাঠান</a>
+    <button class="btn" id="again" type="button">আবার লিখুন</button>
+  </div>
+</section>
+</main>
+
+<footer>
+  <img class="spin foot-alpona" src="assets/alpona.svg" alt="">
+  <div class="reveal">
+    <p class="quote">প্রজাপতির আশীর্বাদে<br>মধুময় হোক এ মিলন,<br>সুখে ভরে উঠুক সারাটি জীবন।</p>
+    <h2><span data-c="brideShort"></span> <em>ও</em> <span data-c="groomShort"></span></h2>
+    <p class="date" data-c="dateText"></p>
+    <div class="divider"></div>
+    <p>আপনাদের উপস্থিতি আমাদের আনন্দকে পূর্ণতা দেবে।</p>
+    <p class="small">ধন্যবাদ · Thank you</p>
+  </div>
+</footer>
+</div>
+
+<dialog id="lightbox" aria-label="ছবি">
+  <button type="button" class="lb close" aria-label="বন্ধ করুন">×</button>
+  <button type="button" class="lb prev" aria-label="আগের ছবি">‹</button>
+  <img id="big" alt="">
+  <button type="button" class="lb next" aria-label="পরের ছবি">›</button>
+  <p id="counter"></p>
+</dialog>
+
+<!-- Optional: the site still works if these fail to load -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
